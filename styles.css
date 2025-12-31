@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 62.5%;
+}
+body {
+    font-size: 1.6rem;
+    background-color: palegreen;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 6rem 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+header {
+    max-width: 35rem;
+    img {
+        width: 100%;
+        filter: invert(2);
+    }
+    h1 {
+        text-align: center;
+    }
+    margin-bottom: 4rem;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    #change-due {
+        color: red;
+        font-size: 2rem;
+        text-align: center;
+        width: 100%;
+        max-width: 30rem;
+        margin-bottom: 1rem;
+        text-transform: capitalize;
+    }
+    label {
+        font-size: 1.8rem;
+        margin-bottom: 0.5em;
+    }
+    input {
+        width: 100%;
+        height: 4rem;
+        padding: 0 1em;
+        border: none;
+        font-size: 1.8rem;
+        border-radius: 0.5rem;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        text-align: right;
+        margin-bottom: 1rem;
+        &::-webkit-inner-spin-button {
+            display: none;
+        }
+        &:focus {
+            outline: 2px solid palegoldenrod;
+        }
+    }
+    button {
+        border: none;
+        padding: 1rem 4rem;
+        background-color: darkseagreen;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 2rem;
+        border-radius: 0.5rem;
+        align-self: flex-end;
+    }
+}
+.register {
+    .total {
+        padding: 1.5rem;
+        background-color: burlywood;
+        font-size: 1.8rem;
+        font-weight: bold;
+        width: max-content;
+        border-radius: 0.5rem;
+        margin-bottom: 2rem;
+    }
+    .change {
+        h2 {
+            margin-bottom: 1.5rem;
+        }
+        div {
+            display: flex;
+            background-color: hsla(240, 100%, 99%, 0.507);
+            padding: 1.5rem 1.5rem 0 1.5rem;
+            align-items: center;
+            gap: 2rem;
+            justify-content: space-between;
+        }
+        div:nth-of-type(1) {
+            border-radius: 0.5rem 0.5rem 0 0;
+        }
+        div:nth-of-type(9) {
+            padding-bottom: 1.5rem;
+            border-radius: 0 0 0.5rem 0.5rem;
+        }
+    }
+}
